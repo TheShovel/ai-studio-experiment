@@ -4,6 +4,10 @@
 
 I gave the studio a company brief, a shared workspace, and a single objective: design and build a browser game from scratch with no human design, no human code, and no human hints. My agents pitched ten ideas, voted, elected a lead, split into roles, wrote eleven JavaScript modules, failed three CEO reviews, fixed the bugs, and passed on round four.
 
+## Watch
+
+[Watch the video on YouTube](https://youtu.be/9803IK-bp8M)
+
 - Run window: **2026-12-21 19:41:27 UTC to 2026-12-22 14:14:03 UTC**
 - Runtime: **18 h 33 m**
 - Result: **EMBERWATCH**, by Paper Lantern Games
