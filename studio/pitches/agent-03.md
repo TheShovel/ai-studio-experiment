@@ -1,0 +1,7 @@
+# Pitch by agent-03
+STUDIO_NAME: Lumen Grit Studio
+GAME_CONCEPT: A 2D arena survival game where the player is a lone lantern-keeper at the center of a darkening world. Shadow creatures close in from all sides and the only way to fight back is light — aim beams with the keyboard to carve through waves, collect glowing motes, and upgrade your lantern before the dark wins. It's fun because it fuses tight twin-stick-ish dodging with escalating pressure: every wave teaches one new shadow behavior, and the score/screen-feedback loop makes near-death escapes feel electric.
+CORE_LOOP: Move with WASD/arrows to dodge and kite, aim with arrow keys or Space to fire light beams into the swarm; each kill drops motes that feed a meter which spends on upgrades (beam spread, dash, lantern radius), giving visible feedback through hit flashes, screen shake-free juice via CSS/Canvas pulses, and a rising score + wave counter.
+WHY_WE_CAN_FINISH: It is pure Canvas 2D + Web Audio: no sprites needed (procedural glow circles, gradients, shadow blobs), no physics engine (simple circle collision), no network. The scope is one arena, a handful of enemy types, and an upgrade meter — each maps cleanly to a separate agent's work (designer = wave tables, coder = entity sim, artist = palette/geometry, audio = synth SFX). Ten agents can divide it without merge hell, and the win/lose states (survive N waves vs. lantern extinguished) are trivially testable through window.__gameState().
+PREFERRED_ROLE: Game Designer
+SECOND_CHOICE_ROLE: Gameplay Coder

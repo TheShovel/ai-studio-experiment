@@ -1,0 +1,10 @@
+{
+  "defaultProvider": "vercel-ai-gateway",
+  "defaultModel": "deepseek/deepseek-v4.1-flash-1214",
+  "defaultThinkingLevel": "high",
+  "hideThinkingBlock": true,
+  "enableInstallTelemetry": false,
+  "quietStartup": true,
+  "compaction": { "enabled": false },
+  "defaultTools": ["read", "write", "edit", "bash", "grep", "find", "ls"]
+}

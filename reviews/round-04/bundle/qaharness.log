@@ -1,0 +1,36 @@
+
+== FULL SUITE ==
+DBG P02 held= true pressed= false phase= playing srcs= 11
+
+==== QA RESULTS ====
+PASS [boot] index.html lists 11 js files in order  (js/state.js, js/input.js, js/ui.js, js/audio.js, js/player.js, js/enemies.js, js/combat.js, js/waves.js, js/upgrades.js, js/fx.js, js/game.js)
+PASS [boot] no load errors  (null)
+PASS [boot] phase=menu at rest
+PASS [boot] snapshot has required fields
+PASS [boot] snapshot is JSON-serializable
+PASS [boot] 30 menu frames clean
+PASS [input] Enter starts game from menu
+PASS [input] Esc pauses
+PASS [input] paused frames stay paused
+PASS [input] P resumes
+PASS [input] move axis is live before blur
+PASS [input] blur clears held state (contract)  (moveX=0)
+PASS [input] post-blur only inertial skid, no re-input  (coasted 64px (friction skid is expected))
+PASS [physics] dash+wall stay in arena  (x=1266 y=502)
+PASS [run-win] bot run ends in a valid phase (or documented kite route)  (phase=win wave=10)
+PASS [run-win] reached wave 10 and won legitimately  (score=12677)
+PASS [run-win] drafts taken waves 1-9 (scavenge allowed as a non-sigil wave)  (nova,call,split,lance,quicken,quicken,nova,hearth,split)
+PASS [run-win] fire held through transitions: no swallowed errors
+PASS [draft] first draft opens after wave 1 clear
+PASS [draft] Esc pauses during draft; draft stays open  (phase=paused draft=true)
+PASS [draft] resume keeps draft active
+PASS [draft] card pick closes draft and records ownership  (["split"])
+PASS [run-lose] idle run reaches lose within 8 min sim  (t=17s flameHP=0)
+PASS [run-lose] R from lose restarts without reload, score reset  (phase=playing score=0)
+PASS [boss] run terminates or survives clean (drafts-ignored kite route)  (phase=win)
+PASS [regress] draft #1 opens after its wave and is pickable
+PASS [regress] draft #2 opens after its wave and is pickable
+PASS [regress] draft re-opens after EVERY cleared wave (W1 and W2 taken)  (drafts=2 owned=["lance"] at t=65s phase=playing)
+PASS [regress] umbra spawns at design HP (no hp-scaling on boss)  (hp=2400 maxHp=2400)
+
+29/29 checks passed

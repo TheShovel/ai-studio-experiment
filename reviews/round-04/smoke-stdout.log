@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "hookPresent": true,
+  "startedVia": "Enter",
+  "controlChanges": 32,
+  "phasesObserved": [
+    "menu",
+    "playing",
+    "lose"
+  ],
+  "reachedWin": false,
+  "reachedLose": true,
+  "restartWorks": true,
+  "framesDiffer": true,
+  "consoleErrors": 0,
+  "pageErrors": 0,
+  "fatalError": null
+}

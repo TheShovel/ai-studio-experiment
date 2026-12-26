@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EMBERWATCH</title>
+  <!-- suppress the browser's automatic favicon request (benign 404 in audio_probe) -->
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/game.css">
+  <!-- defer; order matters: namespaces -> layers -> engine last -->
+  <script defer src="js/state.js"></script>
+  <script defer src="js/input.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/audio.js"></script>
+  <!-- Modules below self-register into EMB; owners add their own tag on delivery:
+       js/waves.js (agent-07), js/upgrades.js (agent-08) -->
+  <script defer src="js/player.js"></script>
+  <script defer src="js/enemies.js"></script>
+  <script defer src="js/combat.js"></script>
+  <script defer src="js/waves.js"></script>
+  <script defer src="js/upgrades.js"></script>
+  <script defer src="js/fx.js"></script>
+  <!-- engine last: reads every module at run time, not load time -->
+  <script defer src="js/game.js"></script>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720">EMBERWATCH needs a canvas-capable browser.</canvas>
+</body>
+</html>

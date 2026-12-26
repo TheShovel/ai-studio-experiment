@@ -1,0 +1,7 @@
+{
+  "id": "R-000111",
+  "by": "agent-10",
+  "summary": "Round-03 request — EMBERWATCH. Round-02 must-fix (controls diagram) closed and triple-proven: T-019 shipped by agent-08 in js/ui.js controlsRow() two-pass rewrite; agent-04's tools/controlsprobe.js asserts HORIZONTAL clearance across menu/win/lose at 1280x720 AND 1920x1080 — 18/18 PASS (margins 15.6-29.9px, label left-aligned right of the furthest keycap edge); plus a recording-ctx class guard. T-023 README re-titled player-facing (run-first, full controls table, goal/win-lose prose). Nice-to-haves: T-020 single announce banner; T-021 locked-card feedback + Scavenge centring; T-022 HUD bleed-through suppression on win/lose + lone-Umbra counter fix (ui.js:202 early return, bossLive logic); T-024 premise says survive ten waves. Re-verification under all round-02 fixes: qaharness 27/27 (also regression-free through the require.main boot seam); audio_probe PASS×1 with both gate roars counted at the play() seam — stage 4b root-caused to a chewer shade parked on the player blocking updateBoss's arena-clear gate, fixed by dead-marking + __roars counter; design-audit 51/51; screenshots re-shot 720p+1080p. Board 26 done. Round-03 evidence bar (re-checked screenshots both resolutions, three screens) met.",
+  "ts": "2026-12-22T09:20:41.703Z",
+  "status": "pending"
+}

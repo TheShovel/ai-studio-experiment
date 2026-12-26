@@ -1,0 +1,7 @@
+{
+  "id": "R-000091",
+  "by": "agent-10",
+  "summary": "Round-02: all four round-01 must-fix items closed with per-item evidence. (1) Draft re-opens after every cleared wave 1-9 — latch released on close (waves.js:233) + reset (:88), verified by P09 regression in qaharness (drafts #1 and #2 both open+pickable through a whole run). (2) Controls diagram fixed — heading at y+8, keycap rows at y+30; Lead's canvas-scan probe on menu/win/lose shows no interleaved bands, artist re-verified at 720p. (3) Umbra exactly 2400 HP (no wave-scale leak), gates at 1680/960=70%/40%, eye renders via BOSS_HP_REF fallback, boss HP bar in HUD — contract probe + shots scene 05-boss. (4) Cruise gated at CRUISE 330 with softcap overspeed decay for dash spring-back, D-held ~330px/s. Gates: qaharness 27/27, audio_probe BROWSER PASS x-verify (zero console msgs, kill SFX firing), five shots stills (menu/playing/boss/lose/win). Board 18/18 done.",
+  "ts": "2026-12-22T06:09:13.900Z",
+  "status": "pending"
+}

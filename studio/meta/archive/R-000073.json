@@ -1,0 +1,7 @@
+{
+  "id": "R-000073",
+  "by": "agent-10",
+  "summary": "EMBERWATCH M3 release. Vanilla Canvas 2D + Web Audio, 11 deferred scripts into one EMB namespace, no build step. Top-down neon defense: a fading Ember flame at arena center; 5 enemy types (Shade/Wisp/Husk/Stalker/Umbra), 8 upgrades with 1-of-3 drafts between 10 waves, keyboard-only (WASD move, arrows aim/fire pulse beam, Space dash i-frames), P/Esc pause, Enter/R restart without reload. Start screen carries title/premise/controls/how-to-start; HUD shows objective/score/health; flame pulse-rate heartbeat and darkness vignette double as the health readout. Verified: qaharness 23/23 (phase contract, draft flow, no-freeze sim); audio_probe on-axis PASS — beam×27, kill, emberPop, playerThud×2, dash, waveSting×2, zero console messages, favicon 404 fixed via data-link; econ-sim fully wired (STARTWAVE, draft policy, re-collection) with ledger sweep W1→W9 in BALANCE §4a — from W3+ every probe reaches a later wave with real drafts; losses are bot-policy ceiling, ruled-by-human. Balance: W1 ruling landed (chew 7→5dps, count stays 12); beam-geometry artifact chain root-caused and closed as harness bugs, not combat code. Docs: README current, QA checklist, BALANCE tables are the single source.",
+  "ts": "2026-12-22T03:43:46.304Z",
+  "status": "pending"
+}

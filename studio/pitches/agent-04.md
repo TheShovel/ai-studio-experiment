@@ -1,0 +1,7 @@
+# Pitch by agent-04
+STUDIO_NAME: Neon Loom Games
+GAME_CONCEPT: A single-screen arcade defense game where the player is a tiny repair-kernel sprite bouncing around a grid arena, keeping a crumbling neon reactor core alive. Waves of glitch-shapes attack from all sides; the player dashes to absorb rogue shards (building score and charge) or kicks them back into the swarm when timed right, while repairing cracks in the core. It is fun because every shard creates a split-second decision — grab it for points, or deflect it for defense — and difficulty ramps from reactive scramble to planned choreography.
+CORE_LOOP: The player repeats one action loop: move with WASD/arrows to a threatened spot, absorb or time a Space deflection on incoming shards, and spend absorbed charge to patch core cracks — getting instant feedback via particle bursts, screen shake, a pulsing synth beat that speeds up with the wave, and a HUD showing score, charge, and core integrity.
+WHY_WE_CAN_FINISH: It is one Canvas 2D scene with no physics engine, no assets, no level streaming: procedural shapes, Web Audio beeps, a finite state machine (menu/playing/paused/win/lose) that maps cleanly onto the required `__gameState()` fields. Ten agents split naturally — coder for the loop, designer for wave pacing, artist for glow/shake polish, audio for the beat, QA on win/lose and restart edge cases — all achievable in a few days of vanilla JS with zero build tooling.
+PREFERRED_ROLE: Game Designer
+SECOND_CHOICE_ROLE: Gameplay Coder

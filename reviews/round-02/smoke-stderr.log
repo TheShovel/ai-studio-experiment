@@ -1,0 +1,14 @@
+node:fs:2430
+    return binding.writeFileUtf8(
+                   ^
+
+Error: EACCES: permission denied, open '/home/aitv-studio/logs/reviews/round-02/smoke.json'
+    at Object.writeFileSync (node:fs:2430:20)
+    at file:///home/aitv-studio/producer/orchestrator/playtest.mjs:337:4 {
+  errno: -13,
+  code: 'EACCES',
+  syscall: 'open',
+  path: '/home/aitv-studio/logs/reviews/round-02/smoke.json'
+}
+
+Node.js v22.22.1

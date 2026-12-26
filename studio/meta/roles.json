@@ -1,0 +1,12 @@
+{
+  "agent-10": "Lead",
+  "agent-01": "Game Designer",
+  "agent-02": "Audio",
+  "agent-03": "Game Designer (Enemies & Curve)",
+  "agent-04": "Artist",
+  "agent-05": "Gameplay Coder (Core Engine)",
+  "agent-06": "Gameplay Coder (Player & Combat)",
+  "agent-07": "Gameplay Coder (Enemies & Waves)",
+  "agent-08": "Gameplay Coder (Upgrades, HUD & Juice)",
+  "agent-09": "QA & Release Engineer"
+}

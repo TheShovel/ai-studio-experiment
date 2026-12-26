@@ -1,0 +1,105 @@
+{
+  "01-menu": {
+    "samples": 70893,
+    "meanLum": 17.2,
+    "lumMin": 5,
+    "lumMax": 255,
+    "warmFrac": 0.0526,
+    "coolFrac": 0.0028,
+    "brightFrac": 0.0259,
+    "distinctBuckets": 117
+  },
+  "controls-menu": {
+    "clusters": [
+      "128-167",
+      "189-190",
+      "213-225",
+      "249-257",
+      "280-280",
+      "286-301",
+      "314-335",
+      "348-348",
+      "354-369",
+      "652-663",
+      "681-689"
+    ],
+    "n": 11,
+    "minGap": 6
+  },
+  "02-playing": {
+    "samples": 70893,
+    "meanLum": 25,
+    "lumMin": 6,
+    "lumMax": 245,
+    "warmFrac": 0.1376,
+    "coolFrac": 0.0057,
+    "brightFrac": 0.0288,
+    "distinctBuckets": 185
+  },
+  "05-boss": {
+    "samples": 70893,
+    "meanLum": 26,
+    "lumMin": 6,
+    "lumMax": 240,
+    "warmFrac": 0.1522,
+    "coolFrac": 0.0056,
+    "brightFrac": 0.0351,
+    "distinctBuckets": 199
+  },
+  "controls-lose": {
+    "clusters": [
+      "127-168",
+      "189-190",
+      "213-229",
+      "239-249",
+      "295-303",
+      "326-326",
+      "332-347",
+      "360-360",
+      "366-374",
+      "381-381",
+      "400-411",
+      "652-663"
+    ],
+    "n": 12,
+    "minGap": 6
+  },
+  "03-lose": {
+    "samples": 70893,
+    "meanLum": 15.1,
+    "lumMin": 6,
+    "lumMax": 227,
+    "warmFrac": 0.0153,
+    "coolFrac": 0.0244,
+    "brightFrac": 0.0215,
+    "distinctBuckets": 124
+  },
+  "controls-win": {
+    "clusters": [
+      "127-168",
+      "189-190",
+      "213-225",
+      "239-249",
+      "295-303",
+      "326-326",
+      "332-347",
+      "360-360",
+      "366-374",
+      "381-381",
+      "400-411",
+      "652-663"
+    ],
+    "n": 12,
+    "minGap": 6
+  },
+  "04-win": {
+    "samples": 70893,
+    "meanLum": 16.6,
+    "lumMin": 7,
+    "lumMax": 255,
+    "warmFrac": 0.0316,
+    "coolFrac": 0.0034,
+    "brightFrac": 0.0211,
+    "distinctBuckets": 121
+  }
+}

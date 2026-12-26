@@ -1,0 +1,44 @@
+AI GAME STUDIO — COMPUTE SNAPSHOT 2026-12-22 10:52 UTC
+======================================================
+
+GPU: AMD Radeon RX 6600 XT (Navi 23, gfx1032, 8 GiB, PCI 1002:73ff)
+  rocm-smi: temp 75.0 C | power 55 W (cap 100 W) | fan 14% | SCLK 2680 MHz | MCLK 875 MHz
+  GPU busy samples (10s, 1s cadence): 76 78 92 58 44 46 47 44 44 43  -> avg 57.2%, peak 92%
+  VRAM: 7.94 / 7.98 GiB (99.5%) | GTT: 5.25 GiB
+  GPU process: llama-server PID 1582571 via /dev/dri/renderD128 (Vulkan; rocm-smi KFD pids: none)
+  model: qwen4 Qwen4-35B-A3B-Uncensored v6 IQ2_S-RCO + Repair LoRA | 256k ctx, -np 1 slot, q8_0 KV, 4 threads, --n-cpu-moe 20
+
+CPU: 12 threads | util 22.3% (10s avg) | load 2.31 2.23 2.16 | k10temp 72 C
+RAM: 15.3 / 22.8 GiB (67%) | available 7.7 GiB | buff/cache 7.8 GiB | swap 2.0 / 8.0 GiB
+
+TOP PROCESSES (live top -b -n 2, second sample / ps):
+PID      USER            CPU%    MEM%   RSS        PROCESS
+1582571  aitv  256     59.2   13.5GiB    llama-server (qwen4, threads 3x96% + main)
+1986315  root            0.1     0.3    73MiB      orchestrator.mjs (scheduler, socket, logging)
+1851555  aitv  3.0     0.4    106MiB     node pi-mobile server
+1582546  aitv  1.0     0.3    74MiB      llama-swap proxy :8080
+1986323  aitv            2.0     0.4    105MiB     pi worker (agent-06 on shift)
+  + 9 more aitv pi worker sessions idle (10 total, 1.14 GiB RSS, ~116 MiB each, ~0.07% CPU)
+
+STUDIO RUN:
+  phase work | turn 92 | review round 3 | elapsed 15h 11m | started 2026-12-21 19:41 UTC
+  tool calls 857 | context compactions 54 | reviews 3 FAIL / 0 PASS | agent errors 0 | 2 timeouts recovered
+  local tokens: 1.95M in / 577k out / 25.1M cache hit | CEO (deepseek-v4.1-flash): 5.70M tokens, $0.31
+
+RAW HTOP CAPTURE (pty, 2026-12-22 10:52 UTC):
+ =    0[||||||| 50.0%]   3[         0.0%]   6[|||||||  50.0%]  9[|||||||||66.7%]  1[|||||||100.0%]   4[|||||||100.0%]   7[          0.0%] 10[         
+ 0.0%]  2[         0.0%]   5[|||||   33.3%]   8[          0.0%] 11[          0.0%]Mem[|||||||||||||||||||||14.9G/22.8G] Tasks: 98, 512 thr, 207 kthr; 
+4 runninSwp[|||||||||            1.78G/8.00G] Load average: 2.14 2.20 2.15 Uptime: 4 days, 12:01:20[Main] [I/O]     PID USER       PRI  NI  VIRT   RES
+   SHR S  CPU% MEM%   TIME+  Command 1582707 aitv_se  20   0 28.2G 13.5G     0 R  96.0 59.3  6h32:54 /home/aitv1582708 aitv_se  20   0 28.2G 
+13.5G     0 R  96.0 59.3  6h32:54 /home/aitv1582709 aitv_se  20   0 28.2G 13.5G     0 R  96.0 59.3  6h32:55 /home/aitv1582571 aitv_se  20 
+  0 28.2G 13.5G 6101M S  48.0 59.3  8h23:06 /home/aitv2016181 aitv_se  20   0  9184  5556  3932 R  48.0  0.0  0:00.07 htop -d 101 root        20
+   0 27416 13428  8384 S   0.0  0.1  7:15.63 /sbin/init428 root        19  -1  134M 25068 24012 S   0.0  0.1 1d23h31m /usr/lib/syst467 root       -11 
+  0  273M  9700  7208 S   0.0  0.0  0:05.83 /usr/sbin/mul478 root        20   0  273M  9700     0 S   0.0  0.0  0:00.00 /usr/sbin/mul479 root       -1
+1   0  273M  9700     0 S   0.0  0.0  0:00.00 /usr/sbin/mul480 root       -11   0  273M  9700     0 S   0.0  0.0  0:00.00 /usr/sbin/mul481 root       
+-11   0  273M  9700     0 S   0.0  0.0  0:00.00 /usr/sbin/mul482 root       -11   0  273M  9700     0 S   0.0  0.0  0:14.98 /usr/sbin/mulF1Help  F2Set
+up F3SearchF4FilterF5Tree  F6SortByF7Nice -F8Nice +F9Kill  F10Quit||||    17|||     12.6|||||||||54.44.4|  36.0%|64.7%|1|2||3        6.0|1||515716102M
+ R  64.68h23:07764.65864.6709    0 R  64.66h32:55 /home/aitv18515551382M  105M 25844 S   2.0  0.5  4:03.29 /usr/bin/node2016181 aitv_se  9212  5
+620  3964 R   2.0  0.0  0:00.09 htop -d 1028425  -5 25620 16156  7900 S   1.0  0.1 23:03.80 python3 /usr/1582563 aitv_se  20   0 1328M 75880     0 
+S   1.0  0.3  0:15.65 /usr/local/bi1582586 aitv_se 28.2G 13.5G   1.0 59.3  0:40.90 /home/aitv1583415 aitv_se  20   0 1328M 7588  1.0  0.3  0:
+12.78 /usr/local/bi1986323 aitv        20   0 11.1G  104M 56420 S   1.0  0.4  0:12.55 pi  1 root        20   0 27416 13428  8384 0.1  7:15.63 /sbin/in
+it28 root        19  -1  134M 25068 24012 0.1 1d23h31m /usr/lib/syst        15.8|6|    26.75 01 5

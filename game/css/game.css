@@ -1,0 +1,34 @@
+/* EMBERWATCH — css/game.css
+ * Canvas letterboxing + page chrome only. All HUD/screens render on-canvas
+ * (see js/ui.js). System fonts, no webfonts, no external anything. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #030209; /* deep indigo-black behind the letterbox */
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#game {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  aspect-ratio: 16 / 9;
+  width: min(100vw, calc(100vh * 16 / 9));
+  background: #05040c; /* must match EMB.palette.bgOuter */
+  outline: none;
+  /* subtle warm halo so the arena edge melts into the page */
+  box-shadow: 0 0 80px rgba(255, 140, 59, 0.06), 0 0 24px rgba(138, 92, 240, 0.08);
+}
+
+/* canvas is keyboard-driven; never show focus rectangles over it */
+#game:focus { outline: none; }
+
+::selection { background: transparent; } /* no text-select shimmer on canvas edges */

@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0e14"/><stop offset="1" stop-color="#0e1219"/>
+  </linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f0883e" stop-opacity="0.35"/><stop offset="1" stop-color="#f0883e" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="spark" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#58a6ff" stop-opacity="0.35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+    <circle cx="20" cy="20" r="0.7" fill="#1a2230"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="1600" height="1120" rx="0" fill="url(#bg)"/>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<rect x="36" y="30" width="4" height="52" rx="2" fill="#f0883e"/>
+<text x="52" y="54" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="26" font-weight="700" fill="#e6edf3" text-anchor="start" letter-spacing="0.5">EMBERWATCH STUDIO — COMPUTE DASHBOARD</text>
+<text x="52" y="80" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start">AMD Radeon RX 6600 XT · 12 threads · llama.cpp Qwen4-35B-A3B (IQ2_S + LoRA) · single slot, 256k ctx · 10 isolated pi sessions</text>
+<rect x="1196" y="28" width="368" height="38" rx="19" fill="#0f2a1e" stroke="#238636" stroke-width="1"/>
+<circle cx="1218" cy="47" r="5" fill="#3fb950"/>
+<text x="1232" y="51.5" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#7ee787" text-anchor="start">RUNNING · phase work · turn 92 · review 3 / 25</text>
+<text x="1564" y="84" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#8b949e" text-anchor="end">2026-12-22 10:52 UTC · uptime 4d 12h</text>
+<rect x="36" y="104" width="760" height="268" rx="16" fill="#12161f" stroke="#1f2633" stroke-width="1"/><rect x="36" y="124" width="4" height="20" rx="2" fill="#f0883e"/><text x="54" y="139" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3" text-anchor="start" letter-spacing="0.3">GPU · RADEON RX 6600 XT</text><text x="778" y="138" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="end">rocm-smi · 10s live sample</text>
+<text x="54" y="161" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start">Navi 23 (gfx1032) · 8 GiB · Vulkan offload · --n-cpu-moe 20 · -t 4 · -np 1 · 256k q8_0 KV</text>
+<text x="54" y="192" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1.1">VRAM · 99.5% FULL</text>
+<text x="54" y="222" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">7.94</text>
+<text x="116" y="222" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start">/ 7.98 GiB</text>
+<rect x="54" y="232" width="320" height="12" rx="6.0" fill="#161c28"/><rect x="54" y="232" width="318.4" height="12" rx="6.0" fill="#f85149"/>
+<text x="54" y="264" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start">q8_0 KV cache 256k + weights + LoRA · GTT 5.25 GiB</text>
+<text x="410" y="192" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1.1">GPU BUSY · 10s AVG</text>
+<text x="410" y="222" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">57%</text>
+<text x="468" y="222" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start">avg · peak 92% · 43–92% range</text>
+<polygon points="410.0,270 410.0,248.6 445.6,247.5 481.1,240.2 516.7,258.0 552.2,265.3 587.8,264.2 623.3,263.7 658.9,265.3 694.4,265.3 730.0,265.8 730.0,270" fill="url(#spark)"/>
+<polyline points="410.0,248.6 445.6,247.5 481.1,240.2 516.7,258.0 552.2,265.3 587.8,264.2 623.3,263.7 658.9,265.3 694.4,265.3 730.0,265.8" fill="none" stroke="#58a6ff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="410.0" cy="248.6" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="445.6" cy="247.5" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="481.1" cy="240.2" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="516.7" cy="258.0" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="552.2" cy="265.3" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="587.8" cy="264.2" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="623.3" cy="263.7" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="658.9" cy="265.3" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="694.4" cy="265.3" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<circle cx="730.0" cy="265.8" r="2.6" fill="#0b0e14" stroke="#58a6ff" stroke-width="1.6"/>
+<rect x="54" y="276" width="168" height="46" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/><text x="66" y="292" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1.1">TEMP</text><text x="66" y="310" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#f0883e" text-anchor="start">75 °C</text>
+<rect x="232" y="276" width="168" height="46" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/><text x="244" y="292" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1.1">POWER</text><text x="244" y="310" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#d29922" text-anchor="start">55 / 100 W</text>
+<rect x="410" y="276" width="168" height="46" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/><text x="422" y="292" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1.1">FAN</text><text x="422" y="310" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#39c5cf" text-anchor="start">14%</text>
+<rect x="588" y="276" width="190" height="46" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/><text x="600" y="292" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1.1">SCLK / MCLK</text><text x="600" y="310" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#2dd4bf" text-anchor="start">2680 / 875 MHz</text>
+<text x="54" y="350" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#586173" text-anchor="start">GPU process: llama-server PID 1582571 (/dev/dri/renderD128) · rocm-smi KFD pids: none (Vulkan path)</text>
+<rect x="808" y="104" width="756" height="268" rx="16" fill="#12161f" stroke="#1f2633" stroke-width="1"/><rect x="808" y="124" width="4" height="20" rx="2" fill="#58a6ff"/><text x="826" y="139" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3" text-anchor="start" letter-spacing="0.3">CPU + MEMORY</text><text x="1546" y="138" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="end">12 threads · 22.8 GiB RAM · 8.0 GiB swap</text>
+<text x="826" y="192" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1.1">CPU UTILIZATION · 10s AVG</text>
+<text x="826" y="220" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">22%</text>
+<text x="888" y="220" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#8b949e" text-anchor="start">load 2.31 / 2.23 / 2.16</text>
+<rect x="826" y="230" width="330" height="12" rx="6.0" fill="#161c28"/><rect x="826" y="230" width="73.59" height="12" rx="6.0" fill="#3fb950"/>
+<text x="826" y="262" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start">llama-server ~256% (4 threads) while decoding</text>
+<text x="826" y="277" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start">10 pi workers idle (~0.07% each) · k10temp 72 °C</text>
+<text x="1188" y="192" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1.1">MEMORY · 67% USED</text>
+<text x="1188" y="220" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">15.3</text>
+<text x="1254" y="220" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="13" font-weight="400" fill="#8b949e" text-anchor="start">/ 22.8 GiB</text>
+<rect x="1188" y="230" width="358" height="12" rx="6.0" fill="#161c28"/><rect x="1188" y="230" width="239.86" height="12" rx="6.0" fill="#bc8cff"/>
+<text x="1188" y="262" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start">available 7.7 GiB · buff/cache 7.8 GiB</text>
+<text x="1188" y="277" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start">swap 2.0 / 8.0 GiB (25%)</text>
+<rect x="826" y="300" width="426.31578947368416" height="14" rx="3" fill="#f0883e"/>
+<rect x="1252.3157894736842" y="300" width="36.0" height="14" rx="3" fill="#58a6ff"/>
+<rect x="1288.3157894736842" y="300" width="22.105263157894736" height="14" rx="3" fill="#586173"/>
+<rect x="1310.421052631579" y="300" width="227.36842105263156" height="14" rx="3" fill="#3b3358"/>
+<rect x="1537.7894736842104" y="300" width="9.473684210526315" height="14" rx="3" fill="#1c2433"/>
+<rect x="826" y="325" width="9" height="9" rx="2" fill="#f0883e"/>
+<text x="840" y="334" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">llama-server 13.5 GiB</text>
+<rect x="981.9" y="325" width="9" height="9" rx="2" fill="#58a6ff"/>
+<text x="995.9" y="334" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">pi workers 1.14 GiB</text>
+<rect x="1126.0" y="325" width="9" height="9" rx="2" fill="#586173"/>
+<text x="1140.0" y="334" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">other 0.7 GiB</text>
+<rect x="1234.7" y="325" width="9" height="9" rx="2" fill="#3b3358"/>
+<text x="1248.7" y="334" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">buff/cache 7.2 GiB</text>
+<rect x="1372.9" y="325" width="9" height="9" rx="2" fill="#1c2433"/>
+<text x="1386.9" y="334" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">free 0.3 GiB</text>
+<rect x="36" y="386" width="760" height="292" rx="16" fill="#12161f" stroke="#1f2633" stroke-width="1"/><rect x="36" y="406" width="4" height="20" rx="2" fill="#3fb950"/><text x="54" y="421" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3" text-anchor="start" letter-spacing="0.3">TOP PROCESSES · live snapshot</text><text x="778" y="420" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="end">top -b -n 2 [2nd sample] + ps + htop</text>
+<text x="54" y="454" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">PID</text>
+<text x="128" y="454" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">USER</text>
+<text x="250" y="454" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">CPU%</text>
+<text x="318" y="454" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">MEM%</text>
+<text x="380" y="454" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">RSS</text>
+<text x="456" y="454" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">PROCESS</text>
+<line x1="54" y1="462" x2="778" y2="462" stroke="#1f2633" stroke-width="1"/>
+<rect x="50" y="473" width="732" height="25" rx="6" fill="#172030"/>
+<text x="54" y="490" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#f0883e" text-anchor="start">1582571</text>
+<text x="128" y="490" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">aitv</text>
+<text x="250" y="490" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">256%</text>
+<text x="318" y="490" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">59.2%</text>
+<text x="380" y="490" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">13.5 GiB</text>
+<text x="456" y="490" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#f0883e" text-anchor="start">llama-server · qwen4 · 3×96% + main</text>
+<text x="54" y="518" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="start">1986315</text>
+<text x="128" y="518" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">root</text>
+<text x="250" y="518" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">0.1%</text>
+<text x="318" y="518" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">0.3%</text>
+<text x="380" y="518" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">73 MiB</text>
+<text x="456" y="518" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">orchestrator.mjs · scheduler + socket + logs</text>
+<text x="54" y="546" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="start">1851555</text>
+<text x="128" y="546" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">aitv</text>
+<text x="250" y="546" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">3.0%</text>
+<text x="318" y="546" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">0.4%</text>
+<text x="380" y="546" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">106 MiB</text>
+<text x="456" y="546" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">node · pi-mobile server</text>
+<text x="54" y="574" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="start">1582546</text>
+<text x="128" y="574" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">aitv</text>
+<text x="250" y="574" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">1.0%</text>
+<text x="318" y="574" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">0.3%</text>
+<text x="380" y="574" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">74 MiB</text>
+<text x="456" y="574" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">llama-swap · proxy :8080</text>
+<rect x="50" y="585" width="732" height="25" rx="6" fill="#172030"/>
+<text x="54" y="602" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#39c5cf" text-anchor="start">1986323</text>
+<text x="128" y="602" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">aitv</text>
+<text x="250" y="602" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">2.0%</text>
+<text x="318" y="602" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">0.4%</text>
+<text x="380" y="602" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">105 MiB</text>
+<text x="456" y="602" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#39c5cf" text-anchor="start">pi worker agent-06 · ON SHIFT</text>
+<text x="54" y="630" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#8b949e" text-anchor="start">×9 more</text>
+<text x="128" y="630" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">aitv</text>
+<text x="250" y="630" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">~0.1%</text>
+<text x="318" y="630" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">0.4%</text>
+<text x="380" y="630" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">~116 MiB</text>
+<text x="456" y="630" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">9 idle pi sessions (10 total = 1.14 GiB)</text>
+<text x="54" y="660" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#586173" text-anchor="start">CPU% = instantaneous during token generation · llama-server lifetime avg 82% · journald lifetime avg 44% (now idle)</text>
+<rect x="808" y="386" width="756" height="292" rx="16" fill="#12161f" stroke="#1f2633" stroke-width="1"/><rect x="808" y="406" width="4" height="20" rx="2" fill="#bc8cff"/><text x="826" y="421" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3" text-anchor="start" letter-spacing="0.3">STUDIO RUN · progress</text><text x="1546" y="420" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="end">qwen4 local · 10 isolated sessions (uid aitv)</text>
+<rect x="826" y="440" width="174" height="66" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/>
+<text x="838" y="461" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">TURNS</text>
+<text x="838" y="486" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="16" font-weight="700" fill="#e6edf3" text-anchor="start">92 / 4000</text>
+<rect x="1010" y="440" width="174" height="66" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/>
+<text x="1022" y="461" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">TOOL CALLS</text>
+<text x="1022" y="486" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="16" font-weight="700" fill="#e6edf3" text-anchor="start">857</text>
+<rect x="1194" y="440" width="174" height="66" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/>
+<text x="1206" y="461" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">COMPACTIONS</text>
+<text x="1206" y="486" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="16" font-weight="700" fill="#58a6ff" text-anchor="start">54</text>
+<rect x="1378" y="440" width="174" height="66" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/>
+<text x="1390" y="461" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">REVIEWS</text>
+<text x="1390" y="486" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="16" font-weight="700" fill="#f85149" text-anchor="start">3 FAIL · 0 PASS</text>
+<rect x="826" y="514" width="174" height="66" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/>
+<text x="838" y="535" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">ELAPSED</text>
+<text x="838" y="560" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="16" font-weight="700" fill="#e6edf3" text-anchor="start">15h 11m</text>
+<rect x="1010" y="514" width="174" height="66" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/>
+<text x="1022" y="535" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">AGENT ERRORS</text>
+<text x="1022" y="560" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="16" font-weight="700" fill="#3fb950" text-anchor="start">0 · 2 timeouts</text>
+<rect x="1194" y="514" width="174" height="66" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/>
+<text x="1206" y="535" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">LOCAL TOKENS IN / OUT</text>
+<text x="1206" y="560" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="16" font-weight="700" fill="#e6edf3" text-anchor="start">1.95M · 0.58M</text>
+<rect x="1378" y="514" width="174" height="66" rx="10" fill="#161c28" stroke="#1f2633" stroke-width="1"/>
+<text x="1390" y="535" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">CACHE HITS · CEO</text>
+<text x="1390" y="560" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="16" font-weight="700" fill="#d29922" text-anchor="start">25.1M · $0.31</text>
+<rect x="826" y="618" width="720" height="44" rx="10" fill="#14221f" stroke="#1f4a3b" stroke-width="1"/>
+<circle cx="842" cy="640" r="4" fill="#3fb950"/>
+<text x="854" y="636" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="700" fill="#7ee787" text-anchor="start" letter-spacing="0.5">NOW · turn 92 · 19 min in</text>
+<text x="854" y="652" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">agent-06 [Player &amp; Combat] · debugging winnability / win-bot · started 10:32 UTC</text>
+<rect x="36" y="692" width="920" height="344" rx="16" fill="#12161f" stroke="#1f2633" stroke-width="1"/><rect x="36" y="712" width="4" height="20" rx="2" fill="#39c5cf"/><text x="54" y="727" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3" text-anchor="start" letter-spacing="0.3">AGENTS · 10 pi sessions in shared workspace</text><text x="938" y="726" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="end">context cap 30k → auto-compaction</text>
+<text x="58" y="760" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">AGENT</text>
+<text x="132" y="760" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">ROLE</text>
+<text x="444" y="760" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="end" letter-spacing="1">TURNS</text>
+<text x="532" y="760" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">CONTEXT · 0–30k</text>
+<text x="842" y="760" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#8b949e" text-anchor="start" letter-spacing="1">LAST TURN</text>
+<line x1="54" y1="768" x2="938" y2="768" stroke="#1f2633" stroke-width="1"/>
+<text x="58" y="790" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-01</text>
+<text x="132" y="790" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Game Designer</text>
+<text x="444" y="790" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">13</text>
+<rect x="456" y="782" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="782" width="17.333333333333332" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="782" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="782" width="114.84233333333334" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="790" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">18.1k</text>
+<text x="842" y="790" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">08:19</text>
+<text x="58" y="814" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-02</text>
+<text x="132" y="814" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Audio</text>
+<text x="444" y="814" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">12</text>
+<rect x="456" y="806" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="806" width="16.0" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="806" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="806" width="120.68166666666667" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="814" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">19.1k</text>
+<text x="842" y="814" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">08:57</text>
+<text x="58" y="838" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-03</text>
+<text x="132" y="838" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Game Designer (Enemies &amp; Curve)</text>
+<text x="444" y="838" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">7</text>
+<rect x="456" y="830" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="830" width="9.333333333333334" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="830" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="830" width="107.93900000000001" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="838" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">17.0k</text>
+<text x="842" y="838" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">07:51</text>
+<text x="58" y="862" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-04</text>
+<text x="132" y="862" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Artist</text>
+<text x="444" y="862" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">7</text>
+<rect x="456" y="854" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="854" width="9.333333333333334" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="854" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="854" width="113.73400000000001" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="862" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">18.0k</text>
+<text x="842" y="862" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">07:35</text>
+<text x="58" y="886" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-05</text>
+<text x="132" y="886" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Gameplay Coder (Core Engine)</text>
+<text x="444" y="886" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">7</text>
+<rect x="456" y="878" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="878" width="9.333333333333334" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="878" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="878" width="114.83600000000001" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="886" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">18.1k</text>
+<text x="842" y="886" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">09:48</text>
+<rect x="48" y="894" width="896" height="23" rx="6" fill="#14283b" stroke="#2b5875" stroke-width="1"/>
+<text x="58" y="910" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#39c5cf" text-anchor="start">agent-06</text>
+<text x="132" y="910" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Gameplay Coder (Player &amp; Combat)</text>
+<text x="444" y="910" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">9</text>
+<rect x="456" y="902" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="902" width="12.0" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="902" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="902" width="119.301" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="910" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">18.8k</text>
+<text x="842" y="910" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">10:32</text>
+<rect x="882" y="896" width="56" height="18" rx="9" fill="#0f2a1e" stroke="#238636" stroke-width="1"/>
+<text x="910" y="908.5" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.2" font-weight="700" fill="#7ee787" text-anchor="middle" letter-spacing="0.4">ON SHIFT</text>
+<text x="58" y="934" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-07</text>
+<text x="132" y="934" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Gameplay Coder (Enemies &amp; Waves)</text>
+<text x="444" y="934" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">6</text>
+<rect x="456" y="926" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="926" width="8.0" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="926" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="926" width="112.37866666666667" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="934" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">17.7k</text>
+<text x="842" y="934" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">10:06</text>
+<text x="58" y="958" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-08</text>
+<text x="132" y="958" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Gameplay Coder (Upgrades, HUD &amp; Juice)</text>
+<text x="444" y="958" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">7</text>
+<rect x="456" y="950" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="950" width="9.333333333333334" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="950" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="950" width="113.33500000000001" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="958" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">17.9k</text>
+<text x="842" y="958" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">10:21</text>
+<text x="58" y="982" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-09</text>
+<text x="132" y="982" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">QA &amp; Release Engineer</text>
+<text x="444" y="982" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">8</text>
+<rect x="456" y="974" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="974" width="10.666666666666666" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="974" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="974" width="120.14333333333333" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="982" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">19.0k</text>
+<text x="842" y="982" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">08:30</text>
+<text x="58" y="1006" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#e6edf3" text-anchor="start">agent-10</text>
+<text x="132" y="1006" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Lead</text>
+<text x="444" y="1006" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="700" fill="#e6edf3" text-anchor="end">16</text>
+<rect x="456" y="998" width="24" height="7" rx="3.5" fill="#161c28"/><rect x="456" y="998" width="21.333333333333332" height="7" rx="3.5" fill="#58a6ff"/>
+<rect x="532" y="998" width="190" height="7" rx="3.5" fill="#161c28"/><rect x="532" y="998" width="101.289" height="7" rx="3.5" fill="#3fb950"/>
+<text x="730" y="1006" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">16.0k</text>
+<text x="842" y="1006" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">09:36</text>
+<text x="58" y="1026" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#586173" text-anchor="start">Roles set by elected Lead agent-10 after team vote · 92 turns = 857 tool calls · every turn logged to events.jsonl + timeline.md</text>
+<rect x="968" y="692" width="596" height="344" rx="16" fill="#12161f" stroke="#1f2633" stroke-width="1"/><rect x="968" y="712" width="4" height="20" rx="2" fill="#f0883e"/><text x="986" y="727" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3" text-anchor="start" letter-spacing="0.3">ACTIVITY · turns per hour (UTC)</text><text x="1546" y="726" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="end">bars = turns · line = compactions</text>
+<line x1="1014" y1="954.0" x2="1534" y2="954.0" stroke="#1c2330" stroke-width="1"/>
+<text x="1006" y="957.5" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#586173" text-anchor="end">0</text>
+<line x1="1014" y1="904.0" x2="1534" y2="904.0" stroke="#1c2330" stroke-width="1"/>
+<text x="1006" y="907.5" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#586173" text-anchor="end">5</text>
+<line x1="1014" y1="854.0" x2="1534" y2="854.0" stroke="#1c2330" stroke-width="1"/>
+<text x="1006" y="857.5" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#586173" text-anchor="end">10</text>
+<line x1="1014" y1="804.0" x2="1534" y2="804.0" stroke="#1c2330" stroke-width="1"/>
+<text x="1006" y="807.5" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#586173" text-anchor="end">15</text>
+<rect x="1019.75" y="784.0" width="21" height="170.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1030.25" y="779.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">17</text>
+<text x="1030.25" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">19</text>
+<rect x="1052.25" y="824.0" width="21" height="130.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1062.75" y="819.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">13</text>
+<text x="1062.75" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">20</text>
+<rect x="1084.75" y="934.0" width="21" height="20.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1095.25" y="929.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">2</text>
+<text x="1095.25" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">21</text>
+<rect x="1117.25" y="914.0" width="21" height="40.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1127.75" y="909.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">4</text>
+<text x="1127.75" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">22</text>
+<rect x="1149.75" y="904.0" width="21" height="50.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1160.25" y="899.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">5</text>
+<text x="1160.25" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">23</text>
+<rect x="1182.25" y="924.0" width="21" height="30.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1192.75" y="919.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">3</text>
+<text x="1192.75" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">00</text>
+<rect x="1214.75" y="914.0" width="21" height="40.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1225.25" y="909.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">4</text>
+<text x="1225.25" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">01</text>
+<rect x="1247.25" y="884.0" width="21" height="70.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1257.75" y="879.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">7</text>
+<text x="1257.75" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">02</text>
+<rect x="1279.75" y="894.0" width="21" height="60.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1290.25" y="889.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">6</text>
+<text x="1290.25" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">03</text>
+<rect x="1312.25" y="904.0" width="21" height="50.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1322.75" y="899.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">5</text>
+<text x="1322.75" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">04</text>
+<rect x="1344.75" y="904.0" width="21" height="50.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1355.25" y="899.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">5</text>
+<text x="1355.25" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">05</text>
+<rect x="1377.25" y="894.0" width="21" height="60.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1387.75" y="889.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">6</text>
+<text x="1387.75" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">06</text>
+<rect x="1409.75" y="914.0" width="21" height="40.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1420.25" y="909.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">4</text>
+<text x="1420.25" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">07</text>
+<rect x="1442.25" y="904.0" width="21" height="50.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1452.75" y="899.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">5</text>
+<text x="1452.75" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">08</text>
+<rect x="1474.75" y="924.0" width="21" height="30.0" rx="3" fill="#58a6ff" opacity="0.9"/>
+<text x="1485.25" y="919.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">3</text>
+<text x="1485.25" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">09</text>
+<rect x="1507.25" y="924.0" width="21" height="30.0" rx="3" fill="#3fb950" opacity="0.9"/>
+<text x="1517.75" y="919.0" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#8b949e" text-anchor="middle">3</text>
+<text x="1517.75" y="971" font-family="'DejaVu Sans Mono','Liberation Mono',monospace" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle">10</text>
+<polyline points="1030.2,954.0 1062.8,928.5 1095.2,877.5 1127.8,877.5 1160.2,826.5 1192.8,877.5 1225.2,877.5 1257.8,826.5 1290.2,877.5 1322.8,826.5 1355.2,801.0 1387.8,877.5 1420.2,877.5 1452.8,826.5 1485.2,877.5 1517.8,877.5" fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" opacity="0.9"/>
+<circle cx="1030.2" cy="954.0" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1062.8" cy="928.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1095.2" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1127.8" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1160.2" cy="826.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1192.8" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1225.2" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1257.8" cy="826.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1290.2" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1322.8" cy="826.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1355.2" cy="801.0" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1387.8" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1420.2" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1452.8" cy="826.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1485.2" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<circle cx="1517.8" cy="877.5" r="2.8" fill="#0b0e14" stroke="#f0883e" stroke-width="1.8"/>
+<rect x="990" y="987" width="10" height="10" rx="2" fill="#58a6ff"/>
+<text x="1006" y="996" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">turns / hour (0–18)</text>
+<circle cx="1174" cy="992" r="4.5" fill="none" stroke="#f0883e" stroke-width="2"/>
+<text x="1186" y="996" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start">compactions / hour (0–6)</text>
+<text x="990" y="1016" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#586173" text-anchor="start">Kickoff 19–20 UTC · work 20:19 · reviews 03:43, 06:09, 09:20 — all FAIL so far</text>
+<text x="36" y="1084" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#586173" text-anchor="start">Snapshot 2026-12-22 10:52 UTC · saved in compute-snapshots/snapshot-1052.txt (incl. raw htop + rocm-smi capture)</text>
+<text x="1564" y="1084" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-size="10" font-weight="400" fill="#586173" text-anchor="end">Sources: rocm-smi · sysfs amdgpu · /proc/stat · free · top/htop · /home/aitv-studio/producer/state/state.json · events.jsonl</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "defaultProvider": "home-server",
+  "defaultModel": "qwen4",
+  "defaultThinkingLevel": "low",
+  "hideThinkingBlock": true,
+  "enableInstallTelemetry": false,
+  "quietStartup": true,
+  "compaction": { "enabled": true, "reserveTokens": 16384, "keepRecentTokens": 12000 },
+  "defaultTools": ["read", "write", "edit", "bash", "grep", "find", "ls"]
+}
